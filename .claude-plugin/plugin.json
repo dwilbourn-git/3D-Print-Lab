@@ -1,7 +1,7 @@
 {
   "name": "print-lab",
   "displayName": "Print Lab",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design, check, stress-test and print FDM parts on any printer: setup profile, printability and one-body checks, layer-aware stress analysis, lean-material loop, joins, multicolour clip-on parts, slicer and filament advice, troubleshooting, and a print log that learns.",
   "author": {
     "name": "dwilbourn-git"

@@ -23,8 +23,8 @@ def main():
                  "loads": [{"select": {"frac": [[0.99, 0, 0], [1, 1, 1]], "normal": [1, 0, 0]}, "force": [0, 0, -10]}],
                  "fixed": [{"select": {"frac": [[0, 0, 0], [0.01, 1, 1]], "normal": [-1, 0, 0]}}]}]}
         (d / f"c{ax}.json").write_text(json.dumps(cases))
-        r = run(FEA, d / "bar.stl", d / f"c{ax}.json", "--edge", "2.5", "--material", "PLA")["cases"][0]
-        assert abs(r["p999"] - want) / want < 0.1, (ax, r)
+        r = run(FEA, d / "bar.stl", d / f"c{ax}.json", "--edge", "2.0", "--material", "PLA")["cases"][0]
+        assert abs(r["p999"] - want) / want < 0.15, (ax, r)  # clamped-root singularity and mesh variation
         assert mode in r["mode"], r
         print(f"fea build_axis={ax}: p999 {r['p999']} (theory {want}), {r['mode']}, disp {r['max_disp_mm']}")
     b = run(BEAM, "cantilever", "--load", "10", "--length", "100", "--b", "10", "--h", "10", "--material", "PLA")

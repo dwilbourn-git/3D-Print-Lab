@@ -97,12 +97,20 @@ def wpct(u, w, q):
 
 
 def tet_mesh(stl, edge):
+    import os
     import pytetwild
     import trimesh
-    tm = trimesh.load(stl, force="mesh")
+    tm = trimesh.load(os.path.abspath(stl), force="mesh")
     diag = float(np.linalg.norm(tm.extents))
-    v, c = pytetwild.tetrahedralize(np.asarray(tm.vertices, float), np.asarray(tm.faces, np.int32),
-                                    edge_length_fac=edge / diag, optimize=True)[:2]
+    import tempfile
+    cwd = os.getcwd()
+    with tempfile.TemporaryDirectory() as tmp:  # tetwild drops scratch files in the working folder
+        os.chdir(tmp)
+        try:
+            v, c = pytetwild.tetrahedralize(np.asarray(tm.vertices, float), np.asarray(tm.faces, np.int32),
+                                            edge_length_fac=edge / diag, optimize=True)[:2]
+        finally:
+            os.chdir(cwd)
     a, b, cc, d = (v[c[:, i]] for i in range(4))
     vol = np.einsum("ij,ij->i", np.cross(b - a, cc - a), d - a)
     c = c.copy()

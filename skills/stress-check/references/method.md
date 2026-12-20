@@ -16,7 +16,7 @@ Compression is not checked (printed parts rarely fail that way under daily loads
 - Drop cases use energy: F = sqrt(2 m g h k), with k from the solved compliance. Conservative (no local crushing or plasticity).
 
 ## Validation
-`tests/test_fea.py` checks a 100 x 10 x 10 mm PLA cantilever with 10 N at the tip against beam theory: lying flat and upright both land within 10% of theory (0.15 along layers; 0.30 layer peel), deflection 1.23 mm (theory 1.25). Meshing varies slightly run to run.
+`tests/test_fea.py` checks a 100 x 10 x 10 mm PLA cantilever with 10 N at the tip against beam theory: lying flat and upright both land within about 10% of theory (test allows 15%: the clamped root is a singularity and tetwild meshes vary) (0.15 along layers; 0.30 layer peel), deflection 1.23 mm (theory 1.25). Meshing varies slightly run to run.
 
 ## Lessons from the author's wallet study (Dec 2026)
 - Upright vs flat shell was roughly a draw overall; on its side was worst (over 1.0 when sat on). Flat won because the spring fingers then bend along layers (146% of strain allowance upright, 53% flat) and because flat prints reliably.

@@ -3,6 +3,7 @@
 
   setup.py status                      data folder, profile gaps, log size
   setup.py init [--data-dir D] [--from EXAMPLE.json]
+  setup.py use DATA_DIR                point this computer at an existing data folder
   setup.py set KEY VALUE               dotted key; VALUE parsed as JSON if possible
   setup.py add-filament JSON           add or replace a filament by name
   setup.py show                        print the profile
@@ -57,7 +58,13 @@ def main():
     f = sub.add_parser("add-filament")
     f.add_argument("json")
     sub.add_parser("show")
+    u = sub.add_parser("use")
+    u.add_argument("data_dir")
     a = ap.parse_args()
+
+    if a.cmd == "use":
+        paths.set_data_dir(a.data_dir)
+        a.cmd = "status"
 
     if a.cmd == "init":
         if a.data_dir:

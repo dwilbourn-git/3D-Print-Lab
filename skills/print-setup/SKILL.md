@@ -12,12 +12,13 @@ Script: `python "${CLAUDE_PLUGIN_ROOT}/skills/print-setup/scripts/setup.py" <cmd
 ## Steps
 
 1. Run `setup.py status`. It prints the data folder, profile gaps and how many prints are logged.
-2. If there is no profile, agree a data folder with the user (default `~/.print-lab/data`; suggest one beside their print files so they can see it). Then:
+2. If the user already has a data folder (another computer, a synced drive), run `setup.py use "<folder>"` and stop here.
+3. If there is no profile, agree a data folder with the user (default `~/.print-lab/data`; suggest one beside their print files so they can see it). Then:
    - `setup.py init --data-dir "<folder>"` for a blank profile, or
    - `setup.py init --data-dir "<folder>" --from "${CLAUDE_PLUGIN_ROOT}/examples/profiles/<file>.json"` if an example is close.
-3. Ask only for what is missing, in small batches, using `references/questions.md`. Look things up rather than asking where you can (printer build volume, slicer preset folder, filament TDS) and confirm with the user.
-4. Write answers with `setup.py set <dotted.key> '<json>'` and `setup.py add-filament '<json>'`. Never hand-edit the JSON.
-5. Run `status` again until `missing` is empty, then `show` and read the profile back in two or three lines.
+4. Ask only for what is missing, in small batches, using `references/questions.md`. Look things up rather than asking where you can (printer build volume, slicer preset folder, filament TDS) and confirm with the user.
+5. Write answers with `setup.py set <dotted.key> '<json>'` and `setup.py add-filament '<json>'`. Never hand-edit the JSON.
+6. Run `status` again until `missing` is empty, then `show` and read the profile back in two or three lines.
 
 ## Rules
 

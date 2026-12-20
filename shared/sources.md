@@ -1,0 +1,31 @@
+## Sources
+
+- [S1] GrandpaCAD, *The 3D-Print Phrasebook* (2026), cheatsheet-en.pdf, pages 11, 22 to 29, 33, 35, 36, 38 to 41. grandpacad.com/cheatsheet
+- [S2] Hubs, How to design snap-fit joints: https://www.hubs.com/knowledge-base/how-design-snap-fit-joints-3d-printing/
+- [S3] Hubs, Clearance, transition and interference fit: https://www.hubs.com/knowledge-base/understandings-clearance-transition-and-interference-fit/
+- [S4] Siraya Tech, 3D print joints: https://siraya.tech/blogs/news/3d-print-joints
+- [S5] Markforged, Joinery with Onyx: https://markforged.com/resources/blog/joinery-onyx
+- [S6] Formlabs, Snap-fit enclosures: https://formlabs.com/uk/blog/designing-3d-printed-snap-fit-enclosures/
+- [S7] Printpool, Joining and bonding: https://www.printpool.co.uk/articles/how-to-join-and-bond-3d-printed-parts
+- [S8] 3D Printing UK, Joints: https://3dprintinguk.com/3d-printing-joints/
+- [S9] Protomolecule, Assembly guide: https://protomolecule.co.uk/joining-3d-printed-parts-together-the-professional-guide-to-assembly/
+- [S10] Micromelon, Connections: https://www.micromelon.com.au/resources/connections-in-3d-printing
+- [S11] Hubs, Removing supports: https://www.hubs.com/knowledge-base/how-to-remove-supports-from-3d-prints/
+- [S12] Hubs, Infill: https://www.hubs.com/knowledge-base/infill-in-3d-printing-definition-parts-types/
+- [S13] Hubs, Designing for scalability: https://www.hubs.com/knowledge-base/designing-for-product-scalability/
+- [S14] Formlabs, Interlocking joints: https://formlabs.com/uk/blog/how-to-3d-print-interlocking-joints/ (FDM tolerance 0.5 mm; joint types)
+- [S15] AllIn Studio, Joints: https://allin-studio.com/learn/joints
+- [S16] Micromelon, Troubleshooting: https://www.micromelon.com.au/resources/troubleshooting-3d-prints
+- [S17] Prusa, Modelling with 3D printing in mind: https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135
+- [S19] Bambu Lab wiki, Warping, falling off, collapsing: https://wiki.bambulab.com/en/filament-acc/filament/print-quality/warping-falling-off-collapsing
+- [S20] Creality, K2 first-layer adhesion and compression: https://www.creality.com/blog/k2-series-first-layer-adhesion-and-layer-compression
+- [S21] Bambu Lab wiki, Auto brim: https://wiki.bambulab.com/en/software/bambu-studio/auto-brim
+- [S22] OrcaSlicer wiki, Brim settings: https://www.orcaslicer.com/wiki/print_settings/others/others_settings_brim (Creality Print shares this code base)
+- [S23] CNC Kitchen, Extrusion width vs strength: https://cnckitchen.com/blog/the-effect-of-extrusion-width-on-strength-and-quality-of-3d-prints
+- [S24] Hex-3D-gon, Walls vs infill: https://hex-3d-gon.pages.dev/lessons/strength-002
+- [S25] Bambu Lab wiki, Dry filament: https://wiki.bambulab.com/en/filament-acc/filament/dry-filament
+- [S26] Hackaday, Oh snap: https://hackaday.com/2022/11/11/oh-snap-3d-printing-snapping-parts-without-breakage
+- [S27] Polymaker wiki, Orientation affects strength: https://wiki.polymaker.com/the-basics/fun-3d-printing-facts/print-orientation-affects-strength
+- [S28] Fictiv, Designing snap-fit components: https://www.fictiv.com/articles/how-to-design-snap-fit-components
+- [S29] QIDI, Heat-set inserts (cites CNC Kitchen insert dimensions and M3 hole test): https://qidi3d.com/blogs/guides/heat-set-inserts-3d-prints
+- [A] The plugin author's own prints (Creality K2, PLA, Dec 2026). Field-tested on one setup: treat as strong defaults, and let the user's own print log override them.

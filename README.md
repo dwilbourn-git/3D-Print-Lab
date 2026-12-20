@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="Print Lab logo" width="128">
+
 # Print Lab
 
 A Claude Code plugin for designing and printing FDM parts on any printer with any filament. It sets up a profile of your kit, checks parts before you slice them, assesses whether they survive daily use (with weaker layer bonds accounted for), strips out material the loads do not need, and keeps a print log that turns your results into lessons.
@@ -58,3 +60,7 @@ Profile, print log, lessons and calibration live outside the plugin, so updates 
 python tests/test_fea.py     # FEA and beam screen against beam theory
 python tests/test_tools.py   # setup, log, part checks, fits, snaps, G-code checks
 ```
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). Reference tables cite their sources in `shared/sources.md`.

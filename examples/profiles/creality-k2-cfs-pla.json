@@ -1,0 +1,52 @@
+{
+  "_example_note": "The plugin author's own profile (Creality K2 + CFS, Creality Print 7.3, PLA). Copy with print-setup init --from, then change what differs.",
+  "schema": 1,
+  "printer": {
+    "model": "Creality K2",
+    "build_volume_mm": [260, 260, 260],
+    "enclosed": true,
+    "multi_material": "CFS 4-spool unit",
+    "firmware_api": {"type": "moonraker", "host": "<printer-ip>", "port": 7125},
+    "notes": [
+      "Check the printer screen's nozzle size matches what is fitted (it once reported 0.6 with a 0.4 fitted).",
+      "Run Print Calibration after changing filament type, moving the printer or updating firmware.",
+      "Clean the plate with dish soap and water; hand grease is a top cause of adhesion failure."
+    ]
+  },
+  "nozzles": [
+    {"d": 0.4, "count": 3, "status": "ok"},
+    {"d": 0.6, "count": 1, "status": "blocked"},
+    {"d": 0.8, "count": 1, "status": "ok"}
+  ],
+  "default_nozzle": 0.4,
+  "slicer": {
+    "name": "Creality Print",
+    "version": "7.3",
+    "baseline_process": "0.20mm Standard @Creality K2 0.4 nozzle",
+    "preset_dir": "%APPDATA%\\Creality\\Creality Print\\7.3\\user\\<id>\\{filament,machine,process}",
+    "notes": [
+      "Close Creality Print before editing preset JSON; it rewrites presets on exit.",
+      "Auto brim generates no brim on tall narrow parts; set Outer brim only, 5 to 8 mm, by hand."
+    ]
+  },
+  "filaments": [
+    {"name": "3DQF Rework PLA", "material": "PLA", "slicer_profile": "3DQF Rework PLA",
+     "nozzle_c": [210, 225], "bed_c": 50, "flow": 0.95, "mvs_mm3s": 11,
+     "dry": {"max_c": 40, "hours": "4-6"},
+     "notes": ["Maker recommends 0.6 mm or larger nozzle.", "Feels chalky and brittle versus Creality PLA; avoid for snap fits and living hinges."]},
+    {"name": "3DQF PLA", "material": "PLA", "slicer_profile": "3DQF PLA",
+     "nozzle_c": [220, 240], "bed_c": 60, "flow": 0.95, "chamber_max_c": 38,
+     "dry": {"max_c": 40, "hours": "4-6"},
+     "notes": ["Never print at 260 C: it clogged a 0.6 nozzle."]},
+    {"name": "Creality Hyper PLA", "material": "PLA", "slicer_profile": "Hyper PLA @Creality K2 0.4 nozzle",
+     "nozzle_c": [190, 230], "bed_c": 60, "flow": 0.95, "notes": []}
+  ],
+  "default_filament": "3DQF Rework PLA",
+  "design_tools": {"cad": ["Blender 5.3 via MCP"], "python": ["trimesh", "manifold3d"]},
+  "files_root": "E:\\Development\\3D Print Designs",
+  "preferences": {
+    "lean_target_util": 0.5,
+    "multicolour": "Each colour as a separate part that clips on; no colour swaps.",
+    "units": "mm"
+  }
+}

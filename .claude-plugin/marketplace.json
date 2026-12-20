@@ -1,0 +1,14 @@
+{
+  "name": "print-lab-marketplace",
+  "description": "Print Lab: a Claude Code plugin for designing and printing FDM parts.",
+  "owner": {
+    "name": "dwilbourn-git"
+  },
+  "plugins": [
+    {
+      "name": "print-lab",
+      "source": "./",
+      "description": "3D printing design, checks, stress analysis and a learning print log."
+    }
+  ]
+}

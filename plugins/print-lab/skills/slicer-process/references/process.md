@@ -35,6 +35,16 @@ Tags: [Sn] sources in `shared/sources.md`; [A] author's prints.
 | Tall thin parts with a high centre of gravity: add supports or slow speed/acceleration, or lay flat, or split. | [S19] |
 | **Use:** Outer brim only, 5 to 8 mm, for any part taller than ~3x its narrowest base width, or with a first-layer contact under ~300 mm². Mouse ears for sharp corners on wide flat parts. | [A] (threshold is a working estimate, refine with results) |
 
+### 2.3a Plate layout and long prints (author's rewinder, Dec 2026)
+| Rule | Source |
+|---|---|
+| **One part letting go ruins the whole plate.** Do not ride an adhesion-risky part on a long unattended print: a 13-object, 8 h plate was lost at about 4 mm when one axle came off and was dragged through the rest. Print risky parts on their own short plate first. | [A] |
+| Keep risky parts in the middle of the bed. The axle that failed was the object nearest the bed edge; a 10 mm margin was not enough. | [A] |
+| Long shafts lying on a narrow flat (200 mm long on about 4 mm): own plate, centred, 10 mm outer brim, first layer and first-layer infill at 30 mm/s. | [A] |
+| Thin, low parts can share a plate with a tall frame, and can sit inside its open footprint: they finish early. Parts that were complete when a plate failed are usable; partly printed ones only if the missing layers are not functional. | [A] |
+| Tall open frames left overnight: outer wall 60, inner 100 mm/s, 3 walls. The filament's flow limit caps the real speed anyway, so slowing walls costs little time. | [A] (one frame, not yet compared with stock speed) |
+| **Read the exported G-code header before a long print:** filament and process profile names, nozzle temperature, that `;TYPE:Brim` exists if a brim was meant (auto brim can silently give none), and that the extents including brim sit inside the bed with margin. | [A] |
+
 ### 2.4 Supports
 | Rule | Source |
 |---|---|

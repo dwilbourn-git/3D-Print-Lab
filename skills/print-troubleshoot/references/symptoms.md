@@ -16,4 +16,5 @@ Tags: [Sn] sources in `shared/sources.md`; [A] author's prints. The user's lesso
 | Sagging overhangs | Cooling | Fan max after first layers | [S16] |
 | Clog after hot profile | 260 °C on a 220 to 240 filament | Stay in TDS range | [A] |
 | Joint too tight | Elephant foot, no chamfer, clearance too small | Chamfer 0.4 to 0.5 at bed, enable elephant-foot comp, +0.05 mm steps | [S4] [S17] |
-
+| Whole plate wrecked a few mm up, one long or narrow part missing from its place | That one part lost adhesion (near the bed edge, narrow contact, brim too small) and was dragged through the others | Print it alone, centred, 10 mm brim, 30 mm/s first layer; keep it off long multi-part plates | [A] |
+| Brim expected but none printed | Auto brim computed under its threshold | Search the G-code for `;TYPE:Brim`; set Outer brim only by hand | [A] |

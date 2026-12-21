@@ -29,6 +29,16 @@ Starting values for FDM with a 0.4 mm nozzle. Tags: [Sn] sources in `shared/sour
 | A large first-layer contact prints reliably; tiny contacts and parts starting mid-air turn to spaghetti a few layers in. | [A] |
 | A flat-printed shell can be as strong as upright overall, and its spring features bend along layers (author's wallet FEA: spring strain 146% of allowance upright vs 53% flat). | [A] |
 
+
+### Lessons from generated models
+| Rule | Source |
+|---|---|
+| Stacked features must each sit on something at least as wide. A gear placed above a narrower hub leaves its teeth overhanging; extend the wider feature down to the bed or put it first. | [A] (caught in model review) |
+| A blind bore printed on its side or with its closed end up needs a 45 deg roof or cone end, not a flat ceiling. | [A] |
+| After cutting a bore or pocket, check the part is still one body: a bore longer than its hub leaves the far end floating, and the slicer prints it without complaint. | [A] |
+| A shaft printed lying on a flat that doubles as its drive key needs no supports, but the narrow flat is an adhesion risk: see plate layout in `slicer-process`. | [A] |
+| A gear train multiplies jam torque. Where a reduction drives a mechanism that can jam, add a slip clutch or a deliberately weak, cheap, easy-to-reprint link. | [A] (design stage, not yet printed) |
+
 ## Splitting
 | Rule | Source |
 |---|---|

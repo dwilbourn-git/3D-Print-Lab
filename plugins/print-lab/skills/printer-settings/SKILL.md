@@ -15,7 +15,7 @@ Commands below use the optional Print Lab tools (`print-lab`). If they are not i
 - **Nozzle:** the printer's configured nozzle size must match what is fitted, and so must the slicer printer profile. Mismatches print silently with wrong line widths.
 - **Calibrate** (the printer's own routine: flow, first layer, input shaping) after changing filament type, moving the printer or updating firmware. Skippable for repeats that already worked.
 - **Plate:** wash with dish soap and water; fingerprints are a top cause of adhesion failure. Match the plate type in the slicer.
-- **Nozzle clean:** residue on the nozzle can upset homing and give a high first layer.
+- **Nozzle clean:** residue on the nozzle can upset homing and give a high first layer. Check it after every PETG print: PETG creeps up the outside of the nozzle and must be wiped off hot before the next job.
 - **Clogs:** cold pull (heat, cool to about half print temperature, pull); check temperatures were inside the TDS.
 - **Blocked or worn nozzle:** mark it in the profile (`print-lab setup set nozzles ...`) so no skill suggests it.
 

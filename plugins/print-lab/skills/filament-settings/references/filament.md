@@ -18,6 +18,6 @@ Tags: [Sn] sources in `shared/sources.md`; [A] author's prints. The user's lesso
 | ABS/ASA shrink on cooling; compensate or joints come out undersized. | [S4] |
 | PETG is about 30 to 35% less stiff than PLA. To keep a spring, clip or detent at the same force when moving a PLA design to PETG, scale its thickness by (E_PLA / E_PETG)^(1/3), about +10% (2.2 mm arm became 2.45). | [A] (calculated, not yet printed) |
 | Mixed materials in one assembly: PETG for parts that twist, snap or flex (shafts, cranks, clips, sprung arms); PLA for frames that need stiffness. | [A] (design stage) |
-| A fresh vacuum-packed PETG roll printed undried with a clean first layer and less stringing than the author's PLA. Dry only if symptoms appear, and never above the TDS drying temperature. | [A] (one print) |
+| A fresh vacuum-packed PETG roll printed undried on three plates with clean first layers and less stringing than the author's PLA (245 C, 250 C first layer, bed 75 C, flow 0.95, flow limit 10 mm3/s, profile built on the stock generic PETG base). Dry only if symptoms appear, and never above the TDS drying temperature. | [A] (3 plates, one roll) |
 | Build a new filament profile on the maker's stock profile for that material and nozzle, then change only what the TDS gives (temperatures, bed, flow limit). Keep the stock fan curve when the TDS fan figure (for example 100%) would cost PETG layer strength. | [A] |
 | A proven profile beats a tempting tweak: raising nozzle temperature for strength makes an already stringy filament worse. Change one thing at a time. | [A] |

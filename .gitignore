@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .venv/
 __tracked_surface.stl
+*.egg-info/
+build/

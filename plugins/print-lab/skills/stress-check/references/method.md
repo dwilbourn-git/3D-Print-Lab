@@ -29,7 +29,7 @@ The Print Lab tools' test suite checks a 100 x 10 x 10 mm PLA cantilever with 10
 - Re-check the critical member (the axle: sag about 0.1 mm, stress about 1.3 MPa under a 1.2 kg spool) after each cut, and watch for new failure modes (light stands slide, so they needed link bars).
 
 - Stand FEA: spool weight 0.006 and filament pull 0.05 of allowable, so normal use was never the risk. A 50 N sideways knock on the wall top reached 0.61 (layer peel at the leg foot, 5.6 mm sway). Always include an accident case for light frames.
-- **The torque path was the weak spot, not the frame.** Small drive sections (a 10 mm hex stub, a 10 x 14 mm keyed shaft end) reach about 10 MPa shear at 2 Nm and fail near 3 Nm, below a 5 Nm drill clutch. Screen every section between handle and load with `beam_screen.py torsion`.
+- **The torque path was the weak spot, not the frame.** Small drive sections (a 10 mm hex stub, a 10 x 14 mm keyed shaft end) reach about 10 MPa shear at 2 Nm and fail near 3 Nm, below a 5 Nm drill clutch. Screen every section between handle and load with `print-lab beam torsion`.
 - FEA and the beam screen treat the part as solid. A slim section at 2 walls and 15% infill is a thin tube: either add walls (4 on shafts and cranks) or derate the result.
 - Gearing multiplies jam loads: with a 10:1 reduction, 0.15 Nm at the crank was enough to break the last gear's hub if the mechanism jammed. Fix was a slip clutch set to about a quarter of the breaking torque (sprung-arm stiffness from 3EI/L^3). Not yet proven in print.
 

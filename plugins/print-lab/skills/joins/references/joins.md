@@ -116,9 +116,10 @@ Answer these in order; the first "hard" answer usually decides the family, the r
 | Bayonet: 3 lugs at 120°, twist 30 to 60°, slot = lug + gap, lugs ≥3 x 3 mm with 45° underside, detent 0.3 to 0.5 mm. Print flat. | [S15] [S1] |
 | Printed threads: M2 to M3 fail; M4 to M5 light loads; M6+ reliable. Print screw and nut upright. | [S1] |
 | Threaded lids: pitch 2 to 3 mm, 1.5 to 3 turns, ≥1.6 mm wall behind thread, widen in X/Y only. | [S15] |
-| Coarse round-profile thread for hand nuts on a shaft printed lying down: 6 mm pitch, 0.35 mm radial clearance. Thread only the length the nut travels. | [A] (design stage, not yet fit-tested) |
-| Parts that rub (nut on thread, hub on shaft) in different materials, for example PLA nut on PETG shaft, are expected to run more freely than same on same. | [A] (untested) |
+| Coarse round-profile thread for hand nuts on a shaft printed lying down: 6 mm pitch, 0.35 mm radial clearance. Thread only the length the nut travels. | [A] (PLA parts ran smoothly on a PETG shaft, tested with partly printed nuts; full-height parts and clamping force **untested**) |
+| Parts that rub (nut on thread, hub on shaft) in different materials, for example PLA nut on PETG shaft, are expected to run more freely than same on same. | [A] (PLA on PETG ran smoothly once; same-on-same comparison **untested**) |
 | Clean-up before judging a fit: deburr hole edges and brim remnants, pick strings out of thread roots with a knife point, and file only flats and lead-ins. A fit that is still tight after that needs more clearance in the model, not more filing. | [A] |
+| Split snap pins printed lying down collect brim in the open slot; the slot must be cut clear or the tip cannot squeeze into its hole. Prefer no brim on such pins (see PETG notes in `slicer-process`). | [A] (printed in PETG; the no-brim fix is **untested**) |
 
 ### 5.8 Screws, nuts and inserts
 | Rule | Source |

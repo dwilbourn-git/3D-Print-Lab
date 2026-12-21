@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "print-lab",
-      "source": "./",
+      "source": "./plugins/print-lab",
       "description": "3D printing design, checks, stress analysis and a learning print log."
     }
   ]

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "print-lab-tools"
+version = "0.2.0"
+description = "Optional helper tools for the Print Lab Claude plugin: part checks, joint calculators, stress analysis and a print log."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "trimesh", "manifold3d", "rtree", "networkx"]
+
+[project.optional-dependencies]
+fea = ["scikit-fem", "pyamg", "pytetwild", "pyvista"]
+
+[project.scripts]
+print-lab = "printlab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["printlab*"]
+
+[tool.setuptools.package-data]
+printlab = ["examples/*.json"]

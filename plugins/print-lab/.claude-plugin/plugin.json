@@ -1,0 +1,22 @@
+{
+  "name": "print-lab",
+  "displayName": "Print Lab",
+  "version": "0.2.0",
+  "description": "Design, check, stress-test and print FDM parts on any printer: setup profile, printability and one-body checks, layer-aware stress analysis, lean-material loop, joins, multicolour clip-on parts, slicer and filament advice, troubleshooting, and a print log that learns.",
+  "author": {
+    "name": "dwilbourn-git"
+  },
+  "repository": "https://github.com/dwilbourn-git/3D-Print-Lab",
+  "keywords": [
+    "3d-printing",
+    "fdm",
+    "slicer",
+    "fea",
+    "design-for-manufacture"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "homepage": "https://github.com/dwilbourn-git/3D-Print-Lab",
+  "documentationUrl": "https://github.com/dwilbourn-git/3D-Print-Lab/tree/main/plugins/print-lab#readme",
+  "supportUrl": "https://github.com/dwilbourn-git/3D-Print-Lab/issues"
+}

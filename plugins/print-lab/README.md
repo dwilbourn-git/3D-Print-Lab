@@ -2,7 +2,24 @@
 
 # Print Lab
 
-A Claude plugin for designing and printing FDM parts on any printer with any filament. It sets up a profile of your kit, checks parts before you slice them, assesses whether they survive daily use (with weaker layer bonds accounted for), strips out material the loads do not need, and keeps a print log that turns your results into lessons.
+A Claude plugin that learns from your 3D prints, so a failure only has to happen once.
+
+Most print failures are not mysteries; they are lessons that get forgotten. Print Lab writes every print and its outcome to a log on your own machine, turns results that repeat into rules, and has every skill read those rules before it advises you. Your printer, your filament and your mistakes end up as knowledge that Claude applies next time, in any session, instead of rediscovering it.
+
+Around that loop it helps you design and print FDM parts on any printer with any filament: it sets up a profile of your kit, checks parts before you slice them, assesses whether they survive daily use (with weaker layer bonds accounted for), and strips out material the loads do not need.
+
+## How the learning works
+
+1. **Log** each print: what, how, and whether it worked (the print-log skill asks a few questions; the profile and part check fill in the rest).
+2. **Observe** what it taught as one testable rule, with that print as evidence.
+3. **Promote** the rule to a lesson once two prints agree, or at once when you state it as fact. Evidence against is kept too; a rule with as much against as for is flagged as disputed.
+4. **Apply**: every skill starts by reading its lessons, and your lessons and calibrations override the plugin's reference values.
+
+Example from the author's log: four prints failed the same way about ten minutes in. Swapping filament did not fix it; comparing the settings of good and failed prints did. One custom slicer process was behind every failure. That became a lesson, and the slicer and troubleshooting skills now check G-code for it.
+
+## Effort scales with the stakes
+
+A hook gets a part check and a one-line strength estimate, which takes seconds. Full stress analysis is for parts that carry real load, get loaded every day, or would be costly to fail. The skills say which applies and why.
 
 ## Install
 
@@ -37,7 +54,6 @@ This plugin contains only instructions and reference data. For exact part checks
 - **Lean by default.** Every design skill follows `shared/lean-loop.md`: name the loads, check, simulate, remove material (big openings, not many small holes), repeat until the next cut would cross the target utilisation.
 - **One body per part.** A part that comes out as more than one piece, or is not watertight, fails the check.
 - **Layers matter.** Stress checks use separate strengths along and across layers, so orientation is a design choice, not an afterthought.
-- **Your results win.** Lessons from your own prints and calibrations override the plugin's reference values, which carry source tags (`shared/sources.md`).
 - **Stock first.** Slice from the printer maker's stock process plus a per-filament profile; set an outer brim by hand on tall or narrow parts.
 
 ## What it reads, writes and connects to

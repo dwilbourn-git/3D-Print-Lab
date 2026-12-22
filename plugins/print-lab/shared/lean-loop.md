@@ -2,6 +2,8 @@
 
 Goal: the lightest part that still survives its daily loads, shown by checks, not guessed. Applies to every design, join and colour part.
 
+**Scale the effort to the stakes.** Decorative or lightly loaded parts (a hook for a tea towel, a cable clip, a figure): part check plus one screen, one iteration, done in seconds. The full loop with FEA is for parts that carry real load, are loaded every day, or would be costly or unsafe to fail. Say which level you chose and why; never run FEA just because it is available.
+
 1. **Loads first.** Name the daily-use loads and the failure that matters (use stress-check's load library). No loads named means no basis for removing material.
 2. **Build parametrically** (script or CAD with named dimensions) so each iteration is a number change, not a remodel.
 3. **Check:** `print-lab check` must pass (one body, watertight, fits, printable). Note the mass.

@@ -2,7 +2,7 @@
 
 # Print Lab
 
-Claude plugin and helper tools for designing and printing FDM parts on any printer with any filament.
+A Claude plugin that learns from your 3D prints, so a failure only has to happen once, plus helper tools for designing and printing FDM parts on any printer with any filament. See the [plugin README](plugins/print-lab/README.md) for how the learning works.
 
 | Folder | What it is |
 |---|---|

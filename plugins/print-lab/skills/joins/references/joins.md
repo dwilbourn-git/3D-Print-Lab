@@ -116,10 +116,26 @@ Answer these in order; the first "hard" answer usually decides the family, the r
 | Bayonet: 3 lugs at 120°, twist 30 to 60°, slot = lug + gap, lugs ≥3 x 3 mm with 45° underside, detent 0.3 to 0.5 mm. Print flat. | [S15] [S1] |
 | Printed threads: M2 to M3 fail; M4 to M5 light loads; M6+ reliable. Print screw and nut upright. | [S1] |
 | Threaded lids: pitch 2 to 3 mm, 1.5 to 3 turns, ≥1.6 mm wall behind thread, widen in X/Y only. | [S15] |
-| Coarse round-profile thread for hand nuts on a shaft printed lying down: 6 mm pitch, 0.35 mm radial clearance. Thread only the length the nut travels. | [A] (PLA parts ran smoothly on a PETG shaft, tested with partly printed nuts; full-height parts and clamping force **untested**) |
+| Coarse round-profile thread for hand nuts on a shaft printed lying down: 6 mm pitch, 0.35 mm radial clearance. Thread only the length the nut travels. | [A] (**printed**: full PLA nuts on a PETG shaft held a 1 kg spool through a hand-cranked rewind) |
 | Parts that rub (nut on thread, hub on shaft) in different materials, for example PLA nut on PETG shaft, are expected to run more freely than same on same. | [A] (PLA on PETG ran smoothly once; same-on-same comparison **untested**) |
 | Clean-up before judging a fit: deburr hole edges and brim remnants, pick strings out of thread roots with a knife point, and file only flats and lead-ins. A fit that is still tight after that needs more clearance in the model, not more filing. | [A] |
 | Split snap pins printed lying down collect brim in the open slot; the slot must be cut clear or the tip cannot squeeze into its hole. Prefer no brim on such pins (see PETG notes in `slicer-process`). | [A] (printed in PETG; the no-brim fix is **untested**) |
+
+### 5.7a Pins, plugs and sliders in moving mechanisms (author's rewinder, first real use, Dec 2026)
+Status words: **printed** = seen on the author's prints; **untested** = a proposed fix that no print has confirmed yet. A later session should confirm or correct the untested ones and update this table.
+
+| Rule | Status | Source |
+|---|---|---|
+| Running clearance on a 0.4 nozzle: 0.15 mm radial jammed a part that only centres another; a hand-pushed key at 0.1 mm per side went in but seized; a pivot at 0.2 mm radial turned freely but needed a push to seat. | printed | [A] |
+| Fix for the above: 0.35 mm radial for running parts, 0.25 mm or more per side for sliding keys. | **untested** | [A] |
+| Snap-in parts need a 45 degree lead-in on the edge that enters first; square edges caught on the rim until filed. | printed | [A] |
+| Bevel the mouth of hex and keyed sockets by about 1 mm. A burr on the lip trapped a broken shaft that was otherwise loose. | fault printed; bevel **untested** | [A] |
+| Studs that carry gears sag mainly from slack, not softness: 0.5 mm of slack over a 10 mm hole lets a 6 mm stud lean about 3 degrees, or 1 mm at 20 mm out. A snap slot running through the root makes it worse. Solid infill alone does not cure it. | sag printed; split between causes calculated | [A] |
+| Fix for the above: solid stud with a flange, pulled tight through the wall by a nut, and a thicker journal outside the wall. | **untested** | [A] |
+| Snap bumps alone (three, 0.75 mm) do not hold a loaded rotating part along its axis; a slip clutch popped off its hub in use. Block both directions with solid lips or a cap. | fault printed; cap **untested** | [A] |
+| Plain cross pins and push-on cranks work loose under vibration. Use a split plug with barbs (1.4 mm prongs, 10 mm free length, 0.45 mm squeeze, about 12 N to pull by calculation). | fault printed; plug **untested** | [A] |
+| A square fork on a square guide rod wedges as soon as its carrier sags (0.4 mm was enough by calculation) or turns. Let it touch on rounded ribs and leave about 1 mm elsewhere. | jam printed; ribs **untested** | [A] |
+| Cones or clamps threaded straight onto the shaft save a separate nut, but keep the opposite one keyed so that it carries the torque, or the thread can unwind. | **untested** | [A] |
 
 ### 5.8 Screws, nuts and inserts
 | Rule | Source |

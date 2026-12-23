@@ -45,6 +45,11 @@ Tags: [Sn] sources in `shared/sources.md`; [A] author's prints.
 | Tall open frames left overnight: outer wall 60, inner 100 mm/s, 3 walls. The filament's flow limit caps the real speed anyway, so slowing walls costs little time. | [A] (one frame, not yet compared with stock speed) |
 | **Read the exported G-code header before a long print:** filament and process profile names, nozzle temperature, that `;TYPE:Brim` exists if a brim was meant (auto brim can silently give none), and that the extents including brim sit inside the bed with margin. | [A] |
 
+### 2.3a-1 PLA in a cold room (author's rewinder, Dec 2026)
+| Rule | Status | Source |
+|---|---|---|
+| Printer on a solid floor instead of a wobbly table, bed at 60 C for every layer, a 5 minute bed soak before the start routine and an actively heated chamber at 30 C: three PLA plates in a row (up to 4.8 h) printed clean, after corner lift and stringing before. | printed, 3 plates; changed together, so not separated | [A] |
+
 ### 2.3b PETG process notes (author's rewinder, Dec 2026)
 Status words: **printed** = seen on the author's prints; **untested** = a proposed fix that no print has confirmed yet. A later session should confirm or correct the untested ones and update this table.
 
@@ -57,7 +62,7 @@ Status words: **printed** = seen on the author's prints; **untested** = a propos
 | PETG first layer at 30 mm/s (walls and infill) on textured PEI at 75 C adhered cleanly on three plates, including 200 mm shafts on a 4 mm flat with a 10 mm brim. | printed, 3 plates | [A] |
 | Let PETG cool before removal: wait for the bed to drop below about 40 C, take the flex plate out and bend it. In a closed chamber that took well over 20 minutes; open the door to speed it up. | printed | [A] |
 | Set extra walls per object, not globally: 4 walls on the torque-carrying part (a crank) cost 2 g and 6 minutes on a 54 g plate. Verify from the G-code: the ratio of inner-wall to outer-wall path length per object is about walls minus 1 (3.2 for 4 walls, 1.9 to 2.1 for 3). | printed | [A] |
-| Split a big job by height and risk: flat parts together, tall parts together, the large frame alone and centred. One failure then costs one plate, and the safest plate can run unattended. | layouts checked in G-code; prints **untested** | [A] |
+| Split a big job by height and risk: flat parts together, tall parts together, the large frame alone and centred. One failure then costs one plate, and the safest plate can run unattended. | printed, 3 plates; a 6 mm rod still came loose on the flat plate and was reprinted alone | [A] |
 
 ### 2.4 Supports
 | Rule | Source |

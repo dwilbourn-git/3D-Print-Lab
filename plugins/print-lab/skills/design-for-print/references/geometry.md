@@ -37,7 +37,11 @@ Starting values for FDM with a 0.4 mm nozzle. Tags: [Sn] sources in `shared/sour
 | A blind bore printed on its side or with its closed end up needs a 45 deg roof or cone end, not a flat ceiling. | [A] |
 | After cutting a bore or pocket, check the part is still one body: a bore longer than its hub leaves the far end floating, and the slicer prints it without complaint. | [A] |
 | A shaft printed lying on a flat that doubles as its drive key needs no supports, but the narrow flat is an adhesion risk: see plate layout in `slicer-process`. | [A] |
-| A gear train multiplies jam torque. Where a reduction drives a mechanism that can jam, add a slip clutch or a deliberately weak, cheap, easy-to-reprint link. | [A] (design stage, not yet printed) |
+| A gear train multiplies jam torque. Where a reduction drives a mechanism that can jam, add a slip clutch or a deliberately weak, cheap, easy-to-reprint link. | [A] (**printed**: a clutch slipping between sprung arms and grooves worked; its slip torque is unmeasured) |
+| A shaft that carries twist must not be printed standing up. A 9 mm PETG hex shaft printed in one with its gear snapped across the layers during assembly. Make it a separate pin, printed lying down, held by a collar trapped behind the gear. | [A] (**printed**: the lying pin survived a full rewind) |
+| Give any small part that must be pushed into an enclosed pocket a through hole behind it, so that a rod can push it home or out. | [A] (**untested**) |
+| Before printing or animating an assembly, move every part along its real assembly path in the model and test for collisions in small steps. A clash check of the finished assembly misses parts that cannot get there. | [A] (caught wrong assembly orders twice) |
+| Check moving parts with realistic sag and tilt, not only in their ideal positions: a guide that cleared through its whole cycle in the model jammed in use. | [A] (**printed**) |
 
 ## Splitting
 | Rule | Source |
